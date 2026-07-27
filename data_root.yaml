@@ -1,0 +1,6 @@
+train: datasets/yellow_plants/train/images
+val: datasets/yellow_plants/valid/images
+test: datasets/yellow_plants/test/images
+
+names:
+  0: yellow_leaf
